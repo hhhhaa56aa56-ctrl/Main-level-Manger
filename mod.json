@@ -6,10 +6,10 @@
     "mac": "2.2081",
     "ios": "2.2081"
   },
-  "id": "yourname.main-levels-editor",
+  "id": "timo444.main-levels-editor",
   "name": "Main Levels Editor",
   "version": "v1.1.0",
-  "developer": "YourName",
+  "developer": "Timo444",
   "description": "Edit the name, difficulty face and star count of the main levels, and choose which levels appear in the level select screen.",
   "settings": {
     "show-1": {
