@@ -6,12 +6,18 @@
     "mac": "2.2081",
     "ios": "2.2081"
   },
-  "id": "timo444.main-levels-manger",
-  "name": "Main Levels Manger",
-  "version": "v1.0.1",
-  "developer": "Timo444",
-  "description": "Edit the name, difficulty face and star count of the main levels from the mod settings.",
+  "id": "yourname.main-levels-editor",
+  "name": "Main Levels Editor",
+  "version": "v1.1.0",
+  "developer": "YourName",
+  "description": "Edit the name, difficulty face and star count of the main levels, and choose which levels appear in the level select screen.",
   "settings": {
+    "show-1": {
+      "type": "bool",
+      "name": "1. Stereo Madness - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
+    },
     "name-1": {
       "type": "string",
       "name": "1. Stereo Madness - Name",
@@ -44,6 +50,12 @@
       "default": -1,
       "min": -1,
       "max": 9999
+    },
+    "show-2": {
+      "type": "bool",
+      "name": "2. Back On Track - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
     },
     "name-2": {
       "type": "string",
@@ -78,6 +90,12 @@
       "min": -1,
       "max": 9999
     },
+    "show-3": {
+      "type": "bool",
+      "name": "3. Polargeist - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
+    },
     "name-3": {
       "type": "string",
       "name": "3. Polargeist - Name",
@@ -110,6 +128,12 @@
       "default": -1,
       "min": -1,
       "max": 9999
+    },
+    "show-4": {
+      "type": "bool",
+      "name": "4. Dry Out - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
     },
     "name-4": {
       "type": "string",
@@ -144,6 +168,12 @@
       "min": -1,
       "max": 9999
     },
+    "show-5": {
+      "type": "bool",
+      "name": "5. Base After Base - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
+    },
     "name-5": {
       "type": "string",
       "name": "5. Base After Base - Name",
@@ -176,6 +206,12 @@
       "default": -1,
       "min": -1,
       "max": 9999
+    },
+    "show-6": {
+      "type": "bool",
+      "name": "6. Can't Let Go - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
     },
     "name-6": {
       "type": "string",
@@ -210,6 +246,12 @@
       "min": -1,
       "max": 9999
     },
+    "show-7": {
+      "type": "bool",
+      "name": "7. Jumper - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
+    },
     "name-7": {
       "type": "string",
       "name": "7. Jumper - Name",
@@ -242,6 +284,12 @@
       "default": -1,
       "min": -1,
       "max": 9999
+    },
+    "show-8": {
+      "type": "bool",
+      "name": "8. Time Machine - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
     },
     "name-8": {
       "type": "string",
@@ -276,6 +324,12 @@
       "min": -1,
       "max": 9999
     },
+    "show-9": {
+      "type": "bool",
+      "name": "9. Cycles - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
+    },
     "name-9": {
       "type": "string",
       "name": "9. Cycles - Name",
@@ -308,6 +362,12 @@
       "default": -1,
       "min": -1,
       "max": 9999
+    },
+    "show-10": {
+      "type": "bool",
+      "name": "10. xStep - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
     },
     "name-10": {
       "type": "string",
@@ -342,6 +402,12 @@
       "min": -1,
       "max": 9999
     },
+    "show-11": {
+      "type": "bool",
+      "name": "11. Clutterfunk - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
+    },
     "name-11": {
       "type": "string",
       "name": "11. Clutterfunk - Name",
@@ -374,6 +440,12 @@
       "default": -1,
       "min": -1,
       "max": 9999
+    },
+    "show-12": {
+      "type": "bool",
+      "name": "12. Theory of Everything - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
     },
     "name-12": {
       "type": "string",
@@ -408,6 +480,12 @@
       "min": -1,
       "max": 9999
     },
+    "show-13": {
+      "type": "bool",
+      "name": "13. Electroman Adventures - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
+    },
     "name-13": {
       "type": "string",
       "name": "13. Electroman Adventures - Name",
@@ -440,6 +518,12 @@
       "default": -1,
       "min": -1,
       "max": 9999
+    },
+    "show-14": {
+      "type": "bool",
+      "name": "14. Clubstep - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
     },
     "name-14": {
       "type": "string",
@@ -474,6 +558,12 @@
       "min": -1,
       "max": 9999
     },
+    "show-15": {
+      "type": "bool",
+      "name": "15. Electrodynamix - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
+    },
     "name-15": {
       "type": "string",
       "name": "15. Electrodynamix - Name",
@@ -506,6 +596,12 @@
       "default": -1,
       "min": -1,
       "max": 9999
+    },
+    "show-16": {
+      "type": "bool",
+      "name": "16. Hexagon Force - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
     },
     "name-16": {
       "type": "string",
@@ -540,6 +636,12 @@
       "min": -1,
       "max": 9999
     },
+    "show-17": {
+      "type": "bool",
+      "name": "17. Blast Processing - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
+    },
     "name-17": {
       "type": "string",
       "name": "17. Blast Processing - Name",
@@ -572,6 +674,12 @@
       "default": -1,
       "min": -1,
       "max": 9999
+    },
+    "show-18": {
+      "type": "bool",
+      "name": "18. Theory of Everything 2 - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
     },
     "name-18": {
       "type": "string",
@@ -606,6 +714,12 @@
       "min": -1,
       "max": 9999
     },
+    "show-19": {
+      "type": "bool",
+      "name": "19. Geometrical Dominator - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
+    },
     "name-19": {
       "type": "string",
       "name": "19. Geometrical Dominator - Name",
@@ -638,6 +752,12 @@
       "default": -1,
       "min": -1,
       "max": 9999
+    },
+    "show-20": {
+      "type": "bool",
+      "name": "20. Deadlocked - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
     },
     "name-20": {
       "type": "string",
@@ -672,6 +792,12 @@
       "min": -1,
       "max": 9999
     },
+    "show-21": {
+      "type": "bool",
+      "name": "21. Fingerdash - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
+    },
     "name-21": {
       "type": "string",
       "name": "21. Fingerdash - Name",
@@ -704,6 +830,12 @@
       "default": -1,
       "min": -1,
       "max": 9999
+    },
+    "show-22": {
+      "type": "bool",
+      "name": "22. Dash - Show in menu",
+      "description": "Turn off to hide this level from the main levels screen. Re-open the levels screen to apply.",
+      "default": true
     },
     "name-22": {
       "type": "string",
