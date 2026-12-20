@@ -1,0 +1,742 @@
+{
+  "geode": "5.11.2",
+  "gd": {
+    "win": "2.2081",
+    "android": "2.2081",
+    "mac": "2.2081",
+    "ios": "2.2081"
+  },
+  "id": "yourname.main-levels-editor",
+  "name": "Main Levels Editor",
+  "version": "v1.0.0",
+  "developer": "YourName",
+  "description": "Edit the name, difficulty face and star count of the main levels from the mod settings.",
+  "settings": {
+    "name-1": {
+      "type": "string",
+      "name": "1. Stereo Madness - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-1": {
+      "type": "string",
+      "name": "1. Stereo Madness - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-1": {
+      "type": "int",
+      "name": "1. Stereo Madness - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-2": {
+      "type": "string",
+      "name": "2. Back On Track - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-2": {
+      "type": "string",
+      "name": "2. Back On Track - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-2": {
+      "type": "int",
+      "name": "2. Back On Track - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-3": {
+      "type": "string",
+      "name": "3. Polargeist - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-3": {
+      "type": "string",
+      "name": "3. Polargeist - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-3": {
+      "type": "int",
+      "name": "3. Polargeist - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-4": {
+      "type": "string",
+      "name": "4. Dry Out - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-4": {
+      "type": "string",
+      "name": "4. Dry Out - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-4": {
+      "type": "int",
+      "name": "4. Dry Out - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-5": {
+      "type": "string",
+      "name": "5. Base After Base - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-5": {
+      "type": "string",
+      "name": "5. Base After Base - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-5": {
+      "type": "int",
+      "name": "5. Base After Base - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-6": {
+      "type": "string",
+      "name": "6. Can't Let Go - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-6": {
+      "type": "string",
+      "name": "6. Can't Let Go - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-6": {
+      "type": "int",
+      "name": "6. Can't Let Go - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-7": {
+      "type": "string",
+      "name": "7. Jumper - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-7": {
+      "type": "string",
+      "name": "7. Jumper - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-7": {
+      "type": "int",
+      "name": "7. Jumper - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-8": {
+      "type": "string",
+      "name": "8. Time Machine - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-8": {
+      "type": "string",
+      "name": "8. Time Machine - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-8": {
+      "type": "int",
+      "name": "8. Time Machine - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-9": {
+      "type": "string",
+      "name": "9. Cycles - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-9": {
+      "type": "string",
+      "name": "9. Cycles - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-9": {
+      "type": "int",
+      "name": "9. Cycles - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-10": {
+      "type": "string",
+      "name": "10. xStep - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-10": {
+      "type": "string",
+      "name": "10. xStep - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-10": {
+      "type": "int",
+      "name": "10. xStep - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-11": {
+      "type": "string",
+      "name": "11. Clutterfunk - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-11": {
+      "type": "string",
+      "name": "11. Clutterfunk - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-11": {
+      "type": "int",
+      "name": "11. Clutterfunk - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-12": {
+      "type": "string",
+      "name": "12. Theory of Everything - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-12": {
+      "type": "string",
+      "name": "12. Theory of Everything - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-12": {
+      "type": "int",
+      "name": "12. Theory of Everything - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-13": {
+      "type": "string",
+      "name": "13. Electroman Adventures - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-13": {
+      "type": "string",
+      "name": "13. Electroman Adventures - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-13": {
+      "type": "int",
+      "name": "13. Electroman Adventures - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-14": {
+      "type": "string",
+      "name": "14. Clubstep - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-14": {
+      "type": "string",
+      "name": "14. Clubstep - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-14": {
+      "type": "int",
+      "name": "14. Clubstep - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-15": {
+      "type": "string",
+      "name": "15. Electrodynamix - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-15": {
+      "type": "string",
+      "name": "15. Electrodynamix - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-15": {
+      "type": "int",
+      "name": "15. Electrodynamix - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-16": {
+      "type": "string",
+      "name": "16. Hexagon Force - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-16": {
+      "type": "string",
+      "name": "16. Hexagon Force - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-16": {
+      "type": "int",
+      "name": "16. Hexagon Force - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-17": {
+      "type": "string",
+      "name": "17. Blast Processing - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-17": {
+      "type": "string",
+      "name": "17. Blast Processing - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-17": {
+      "type": "int",
+      "name": "17. Blast Processing - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-18": {
+      "type": "string",
+      "name": "18. Theory of Everything 2 - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-18": {
+      "type": "string",
+      "name": "18. Theory of Everything 2 - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-18": {
+      "type": "int",
+      "name": "18. Theory of Everything 2 - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-19": {
+      "type": "string",
+      "name": "19. Geometrical Dominator - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-19": {
+      "type": "string",
+      "name": "19. Geometrical Dominator - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-19": {
+      "type": "int",
+      "name": "19. Geometrical Dominator - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-20": {
+      "type": "string",
+      "name": "20. Deadlocked - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-20": {
+      "type": "string",
+      "name": "20. Deadlocked - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-20": {
+      "type": "int",
+      "name": "20. Deadlocked - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-21": {
+      "type": "string",
+      "name": "21. Fingerdash - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-21": {
+      "type": "string",
+      "name": "21. Fingerdash - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-21": {
+      "type": "int",
+      "name": "21. Fingerdash - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    },
+    "name-22": {
+      "type": "string",
+      "name": "22. Dash - Name",
+      "description": "Leave empty to keep the original name.",
+      "default": ""
+    },
+    "diff-22": {
+      "type": "string",
+      "name": "22. Dash - Difficulty face",
+      "default": "Default",
+      "one-of": [
+        "Default",
+        "Auto",
+        "Easy",
+        "Normal",
+        "Hard",
+        "Harder",
+        "Insane",
+        "Easy Demon",
+        "Medium Demon",
+        "Hard Demon",
+        "Insane Demon",
+        "Extreme Demon"
+      ]
+    },
+    "stars-22": {
+      "type": "int",
+      "name": "22. Dash - Stars",
+      "description": "-1 keeps the original star count.",
+      "default": -1,
+      "min": -1,
+      "max": 9999
+    }
+  }
+}
