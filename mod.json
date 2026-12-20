@@ -6,9 +6,9 @@
     "mac": "2.2081",
     "ios": "2.2081"
   },
-  "id": "Timo444.main-levels-manger",
+  "id": "timo444.main-levels-manger",
   "name": "Main Levels Manger",
-  "version": "v1.0.0",
+  "version": "v1.0.1",
   "developer": "Timo444",
   "description": "Edit the name, difficulty face and star count of the main levels from the mod settings.",
   "settings": {
